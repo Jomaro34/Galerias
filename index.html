@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jomaro Cabrela — Galerias</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=2" sizes="32x32">
+
+  <!-- CSS original -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Contador de visitas -->
+  <script src="https://cdn.counter.dev/script.js"
+          data-id="e7a29e89-effa-49c1-8723-d4f954930e9a"
+          data-utcoffset="1"></script>
+
+  <style>
+    /* Logo */
+    header .logo {
+      max-width: 450px;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Título GALERIAS */
+    .Galerias-titulo {
+      display: block;
+      width: 100%;
+      text-align: center;
+      font-size: 2.5em;
+      font-weight: bold;
+      margin: 35px 0;
+    }
+
+    /* Grelha das galerias */
+    .Galerias {
+      display: grid;
+      grid-template-columns: repeat(3, 3cm);
+      justify-content: center;
+      gap: 35px 45px;
+      margin: 30px auto 50px;
+      padding: 0 10px;
+    }
+
+    /* Cada Galeria */
+    .Galeria {
+      width: 3cm;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Imagem do Galeria */
+    .Galeria img {
+      display: block;
+      width: 3cm;
+      height: 3cm;
+      object-fit: contain;
+      margin: 0 auto 10px;
+      transition: transform 0.3s ease;
+      transform-origin: center center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Ampliação da imagem para 5 x 5 cm */
+    .Galeria a:first-child:hover img {
+      transform: scale(1.6667);
+      z-index: 100;
+    }
+
+    /* Nome do Galeria */
+    .Galeria a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .Galeria a:hover {
+      text-decoration: underline;
+    }
+
+    .Galeria h3 {
+      font-size: 0.9em;
+      font-weight: normal;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    /* Adaptação a ecrãs pequenos */
+    @media (max-width: 400px) {
+      .Galerias {
+        grid-template-columns: repeat(3, 3cm);
+        column-gap: 20px;
+        row-gap: 30px;
+      }
+
+      .Galerias-titulo {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PARTE SUPERIOR -->
+  <header>
+    <h1></h1>
+    <a href="https://jomaro34.github.io/Jomaro-Cabrela/">
+      <img src="JomaroCabrelaNome.jpg"
+           alt="Nome Jomaro Cabrela"
+           class="logo">
+    </a>
+  </header>
+
+  <main>
+
+    <!-- BIOGRAFIA -->
+    <section class="bio">
+      <p>
+        Artista autodidacta, natural de Cinfães, Portugal,
+        nascido a 19 de Janeiro de 1960.<br>
+        Expõe desde 1982. Actualmente reside em Rio Tinto, Portugal.
+      </p>
+    </section>
+
+    <!-- TÍTULO GALERIAS -->
+    <h2 class="Galerias-titulo">GALERIAS</h2>
+
+    <!-- GRELHA DAS GALERIAS -->
+    <section class="Galerias">
+
+      <!-- Galeria 1 -->
+      <div class="Galeria">
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-Galeria-Diversos-I/">
+          <img src="GaleriaDiversos_1.jpg"
+               alt="Galeria Diversos I">
+        </a>
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-Galeria-Diversos-I/">
+          <h3>Galeria — Diversos I</h3>
+        </a>
+      </div>
+
+      <!-- Galeria 2 -->
+      <div class="Galeria">
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-Galeria-Diversos-II/">
+          <img src="GaleriaDiversos_2.jpg"
+               alt="Galeria Diversos II">
+        </a>
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-Galeria-Diversos-II/">
+          <h3>Galeria — Diversos II</h3>
+        </a>
+      </div>
+
+      <!-- Galeria 3 -->
+      <div class="Galeria">
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-Galeria-Intranquilidade/">
+          <img src="GaleriaIntranquilidade.jpg"
+               alt="Galeria Intranquilidade">
+        </a>
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-Galeria-Intranquilidade/">
+          <h3>Galeria — Intranquilidade</h3>
+        </a>
+      </div>
+
+      <!-- Galeria 4 -->
+      <div class="Galeria">
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-A-Mulher/">
+          <img src="GaleriaMulher.jpg"
+               alt="Galeria A Mulher">
+        </a>
+        <a href="https://jomaro34.github.io/Jomaro-Cabrela-A-Mulher/">
+          <h3>Galeria — A Mulher</h3>
+        </a>
+      </div>
+
+      <!-- Galeria 5 -->
+      <div class="Galeria">
+        <a href="https://jomaro34.github.io/Galeria-QPC/">
+          <img src="GaleriaQPQ.jpg"
+               alt="Galeria QPC">
+        </a>
+        <a href="https://jomaro34.github.io/Galeria-QPC/">
+          <h3>Galeria — QPC</h3>
+        </a>
+      </div>
+
+      <!-- Galeria 6 -->
+      <div class="Galeria">
+        <a href="https://jomaro34.github.io/Galeria-Outros/">
+          <img src="GaleriaOutros.jpg"
+               alt="Galeria Diversos">
+        </a>
+        <a href="https://jomaro34.github.io/Galeria-Outros/">
+          <h3>Galeria — Diversos</h3>
+        </a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- PARTE INFERIOR: FOTOGRAFIA E CRÉDITOS -->
+  <p style="text-align: center;">
+    <a href="https://jomaro34.github.io/Jomaro-Cabrela-Autobiografia/">
+      <img src="Eu.jpg" alt="" width="80" height="110">
+    </a>
+  </p>
+
+  <p style="text-align: center;">
+    <a href="https://jomaro34.github.io/Jomaro-Cabrela/">
+      &copy; Jomaro Cabrela / José Rodrigues
+    </a>
+  </p>
+
+  <!-- REDES SOCIAIS -->
+  <table style="height: 18px; margin-left: auto; margin-right: auto;"
+         width="300">
+    <tbody>
+      <tr>
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.facebook.com/jomaro.cabrela/">
+            <img src="FaceBook.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.facebook.com/jomarocabrelaarte/">
+            <img src="FaceBook.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.instagram.com/jomarocabrela/">
+            <img src="Instagram.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://pt.pinterest.com/jcabrela/">
+            <img src="Pinterest.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.youtube.com/@jomarocabrela">
+            <img src="OriginalSongsRS.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://x.com/JCabrela">
+            <img src="X.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://jomarocabrela-art.blogspot.com/">
+            <img src="blogspot.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://jomaro34.github.io/Dicionario_Rimas/">
+            <img src="Rimas.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://jomaro34.github.io/Colectanea-Proverbios-Ditados-Expressoes-Populares/">
+            <img src="ColectaneaProverbios.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="mailto:jomarocabrela@gmail.com">
+            <img src="Mail_Branco.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>
+      Todos os textos apresentados estão escritos em português europeu,
+      respeitando a grafia anterior ao Acordo Ortográfico de 1990.
+    </p>
+  </footer>
+
+</body>
+</html>
