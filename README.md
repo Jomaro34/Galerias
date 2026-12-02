@@ -1,2 +1,1 @@
-# Livros
-Livros de Jomaro Cabrela
+Galerias de Jomaro Cabrela
